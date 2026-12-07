@@ -1,0 +1,22 @@
+Challenge 1: The Armstrong Number Finder
+
+An Armstrong number (for 3 digits) is a number equal to the sum of cubes of its digits (e.g., 153 = 1³ + 5³ + 3³).
+• Task: Write a function find_armstrong(start, end) that uses loops and math operators (% and //) to find all Armstrong numbers in a given range.
+• Twist: Make it work for numbers of any digit length (e.g., 4-digit numbers like 1634 = 1⁴ + 6⁴ + 3⁴ + 4⁴).
+• Sample Input: find_armstrong(100, 2000)
+• Expected Output: [153, 370, 371, 407, 1634]
+
+Challenge 2: Second Largest Number (No Sorting Allowed)
+
+Finding the highest number in a list is easy, but finding the runner-up requires careful if-else tracking.
+• Task: Write a function second_largest(numbers) that loops through a list once and returns the second largest unique number.
+• Constraint: You cannot use .sort(), sorted(), or max(). If there is no second largest number (e.g., [5, 5, 5]), return None.
+• Sample Input: second_largest([12, 35, 1, 10, 34, 35])
+• Expected Output: 34
+
+Challenge 3: Collatz Conjecture Step Counter
+
+The Collatz Conjecture takes any positive integer n: if n is even, divide it by 2; if n is odd, multiply by 3 and add 1. Repeat until n reaches 1.
+• Task: Write a function longest_collatz(limit) that checks every number from 1 up to limit and returns which starting number takes the most steps to reach 1.
+• Sample Input: longest_collatz(10)
+• Expected Output: 9 (takes 19 steps to reach 1)
