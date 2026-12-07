@@ -1,1 +1,44 @@
+## An Armstrong number (for 3 digits) is a number equal to the sum of cubes of its digits (e.g., 153 = 1³ + 5³ + 3³).• Task: Write a function find_armstrong(start, end) that uses loops and math operators (% and //) to find all Armstrong numbers in a given range.• Twist: Make it work for numbers of any digit length (e.g., 4-digit numbers like 1634 = 1⁴ + 6⁴ + 3⁴ + 4⁴).• Sample Input: find_armstrong(100, 2000)• Expected Output: [153, 370, 371, 407, 1634]
 
+def find_armstrong(start, end):
+    armstrong_numbers = []
+    for num in range(start, end + 1):
+## skip negative numbers
+      if num < 0:
+        continue
+## Count the number
+      temp = num
+      digits = 0
+      if temp == 0:
+        digits = 1
+      else:
+        while temp > 0:
+          digits += 1
+          temp //= 10
+## Extract each digit using modulo (%) and sum their powers
+      temp = num
+      total = 0
+      while temp > 0:
+        digit = temp % 10
+        total += digit**digits
+        temp //= 10
+## Check if the sum matches the original number
+      if total == num:
+        armstrong_numbers.append(num)
+    return armstrong_numbers
+print(find_armstrong(100, 2000))
+
+
+
+#####################
+
+a=[12, 35, 1, 10, 34, 35]
+max1 = float('-inf')
+max2 = float('-inf')
+for n in a:
+  if n > max1:
+    max2 = max1
+    max1 = n
+  elif n > max2 and n!= max1:
+    max2 = n
+print(max2)
